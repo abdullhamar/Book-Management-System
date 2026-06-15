@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+
+# Packages
+packages/
+
+# Build output
+Debug/
+Release/
+
+# Database logs
+*.ldf
+
+# Temporary files
+*.tmp
+
+# Windows
+Thumbs.db
+Desktop.ini
